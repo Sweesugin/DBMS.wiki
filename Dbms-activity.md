@@ -1,4 +1,6 @@
 
+![Screenshot_20241104-134629_Chrome](https://github.com/user-attachments/assets/ab6218d3-5790-461c-b1f1-00bdd8921b35)
+
 ![Screenshot_20241104-131112_Chrome](https://github.com/user-attachments/assets/761de2c0-5b70-4c81-97d9-a70d1b46a4b4)
 1.
 CREATE TABLE employees (
@@ -87,4 +89,15 @@ GROUP BY department;
 17.
 SELECT * FROM employees
 WHERE first_name LIKE '%e';
+18.
+SELECT * FROM employees
+WHERE salary < (SELECT AVG(salary) FROM employees);
 ![Screenshot_20241104-133752_Chrome](https://github.com/user-attachments/assets/78f3dd10-283c-4dfa-b74f-fe47af6565b1)
+19.
+SELECT * FROM employees
+ORDER BY hire_date DESC;
+![Screenshot_20241104-134840_Chrome](https://github.com/user-attachments/assets/32634777-861f-457b-8a80-e0ec01e359f7)
+20.
+SELECT * FROM employees
+WHERE last_name LIKE '%o%';
+![Screenshot_20241104-134941_Chrome](https://github.com/user-attachments/assets/a54b16f9-cc21-47ef-8ce4-54b133ae5d01)
