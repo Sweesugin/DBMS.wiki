@@ -98,3 +98,24 @@ ORDER BY hire_date DESC;
 SELECT * FROM employees
 WHERE last_name LIKE '%o%';
 ![Screenshot_20241104-134941_Chrome](https://github.com/user-attachments/assets/a54b16f9-cc21-47ef-8ce4-54b133ae5d01)
+21.
+SELECT * FROM employees
+WHERE salary < (SELECT salary FROM employees ORDER BY salary LIMIT 1 OFFSET (SELECT COUNT(*) / 2 FROM employees));
+![Screenshot_20241104-135744_Chrome](https://github.com/user-attachments/assets/3147b1e5-fbc5-4991-bbf5-ce62fe60e34d)
+22.
+SELECT * FROM employees
+ORDER BY hire_date ASC
+LIMIT 1;
+![Screenshot_20241104-135914_Chrome](https://github.com/user-attachments/assets/aa56e9f4-2da4-4801-8afc-e4d7dda67a6d)
+23.
+SELECT * FROM employees
+WHERE LENGTH(first_name) = 5 OR LENGTH(last_name) = 5;
+![Screenshot_20241104-140051_Chrome](https://github.com/user-attachments/assets/97501edc-9893-4fd6-b34e-920e203fc832)
+24.
+SELECT MAX(salary) - MIN(salary) AS salary_difference FROM employees;
+![Screenshot_20241104-140227_Chrome](https://github.com/user-attachments/assets/091b5224-b41f-4386-8cba-19039f6b23f2)
+25.
+SELECT * FROM employees
+ORDER BY department, salary DESC;
+![Screenshot_20241104-140331_Chrome](https://github.com/user-attachments/assets/895e4d40-df04-4859-a565-3e90aa1da846)
+
