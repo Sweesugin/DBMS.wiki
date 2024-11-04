@@ -1,3 +1,5 @@
+
+![Screenshot_20241104-131112_Chrome](https://github.com/user-attachments/assets/761de2c0-5b70-4c81-97d9-a70d1b46a4b4)
 1.
 CREATE TABLE employees (
     employee_id INT PRIMARY KEY,
@@ -58,7 +60,31 @@ WHERE first_name LIKE 'A%';
 11.
 SELECT * FROM employees
 WHERE salary BETWEEN 60000 AND 80000;
-![Screenshot_20241104-130906_Chrome](https://github.com/user-attachments/assets/096e86ec-7398-4225-b08f-b6dde375eb0d)
+![Screenshot_20241104-130906_C
+![Screenshot_20241104-131112_Chrome](https://github.com/user-attachments/assets/bd3588ec-a450-409d-ad29-37f2cd7fb743)
+hrome](https://github.com/user-attachments/assets/096e86ec-7398-4225-b08f-b6dde375eb0d)
 12.
 SELECT * FROM employees
 ORDER BY last_name ASC;
+![Screenshot_20241104-131112_Chrome](https://github.com/user-attachments/assets/2a06af8e-9c0c-4a34-b129-36dabef1fd6b)
+13.
+SELECT COUNT(employee_id) AS total_employees FROM employees;
+![Screenshot_20241104-132849_Chrome](https://github.com/user-attachments/assets/0c9c40fc-4838-4e8b-9caf-cd9b527638fa)
+14.
+SELECT MIN(salary) AS lowest_salary
+FROM employees
+WHERE department = 'HR';
+![Screenshot_20241104-133234_Chrome](https://github.com/user-attachments/assets/68658848-5aab-4355-affa-9ca96bc71170)
+15.
+SELECT * FROM employees
+WHERE hire_date LIKE '2021%';
+![Screenshot_20241104-133444_Chrome](https://github.com/user-attachments/assets/13b533d0-9c49-4a07-a33b-75dd8fe69876)
+16.
+SELECT department, AVG(salary) AS average_salary
+FROM employees
+GROUP BY department;
+![Screenshot_20241104-133627_Chrome](https://github.com/user-attachments/assets/77e2bc38-6cad-4926-94c3-3a05129291c7)
+17.
+SELECT * FROM employees
+WHERE first_name LIKE '%e';
+![Screenshot_20241104-133752_Chrome](https://github.com/user-attachments/assets/78f3dd10-283c-4dfa-b74f-fe47af6565b1)
