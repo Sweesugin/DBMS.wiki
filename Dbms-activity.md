@@ -27,3 +27,18 @@ WHERE salary > 70000;
 4.
 SELECT AVG(salary) AS average_salary FROM employees;
 ![Screenshot_20241104-125147_Chrome](https://github.com/user-attachments/assets/00438b4f-9149-4735-8a8e-cf4054f0f8f3)
+5.
+SELECT department, SUM(salary) AS total_salary
+FROM employees
+GROUP BY department;
+![Screenshot_20241104-125438_Chrome](https://github.com/user-attachments/assets/377fa4bc-4e46-4734-829b-56bf16056db1)
+6.
+SELECT * FROM employees
+WHERE hire_date > '2020-01-01';
+![Screenshot_20241104-125642_Chrome](https://github.com/user-attachments/assets/17ce0503-a34a-4b17-9313-20921eb447b5)
+7.
+SELECT department, COUNT(employee_id) AS employee_count
+FROM employees
+GROUP BY department;
+![Screenshot_20241104-125758_Chrome](https://github.com/user-attachments/assets/816341de-7f77-4a8e-8fe3-b20abe66fa08)
+
