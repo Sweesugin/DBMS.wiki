@@ -55,3 +55,10 @@ ORDER BY salary DESC;
 SELECT * FROM employees
 WHERE first_name LIKE 'A%';
 ![Screenshot_20241104-130320_Chrome](https://github.com/user-attachments/assets/fcd29e49-f9dd-4634-ae79-ae1a6253967e)
+11.
+SELECT * FROM employees
+WHERE salary BETWEEN 60000 AND 80000;
+![Screenshot_20241104-130906_Chrome](https://github.com/user-attachments/assets/096e86ec-7398-4225-b08f-b6dde375eb0d)
+12.
+SELECT * FROM employees
+ORDER BY last_name ASC;
