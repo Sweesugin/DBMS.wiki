@@ -42,3 +42,16 @@ FROM employees
 GROUP BY department;
 ![Screenshot_20241104-125758_Chrome](https://github.com/user-attachments/assets/816341de-7f77-4a8e-8fe3-b20abe66fa08)
 
+8.
+SELECT department, MAX(salary) AS highest_salary
+FROM employees
+GROUP BY department;
+![Screenshot_20241104-130039_Chrome](https://github.com/user-attachments/assets/720ff296-bac0-4ceb-a40f-327e6cde8371)
+9.
+SELECT * FROM employees
+ORDER BY salary DESC;
+![Screenshot_20241104-130221_Chrome](https://github.com/user-attachments/assets/b33632be-0630-451e-ade1-7a6d9f7398fc)
+10.
+SELECT * FROM employees
+WHERE first_name LIKE 'A%';
+![Screenshot_20241104-130320_Chrome](https://github.com/user-attachments/assets/fcd29e49-f9dd-4634-ae79-ae1a6253967e)
