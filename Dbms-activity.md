@@ -1,7 +1,4 @@
 
-![Screenshot_20241104-134629_Chrome](https://github.com/user-attachments/assets/ab6218d3-5790-461c-b1f1-00bdd8921b35)
-
-![Screenshot_20241104-131112_Chrome](https://github.com/user-attachments/assets/761de2c0-5b70-4c81-97d9-a70d1b46a4b4)
 1.
 CREATE TABLE employees (
     employee_id INT PRIMARY KEY,
