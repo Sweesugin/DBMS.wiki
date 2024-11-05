@@ -1,3 +1,5 @@
+
+![Screenshot_20241105-082458_Chrome](https://github.com/user-attachments/assets/c7edbb95-d51c-4461-a26b-4bca0534eea8)
 -- Creating the modified Customer table
 CREATE TABLE Customer (
     customer_id INT PRIMARY KEY,
@@ -31,4 +33,15 @@ INSERT INTO Purchases (purchase_id, customer_id, total, purchase_date) VALUES
     (4, 3, 900.00, '2024-10-04'),
     (5, 5, 300.00, '2024-10-03');
 Select*FROM customer;
+
+SELECT customer_name 
+FROM Customer 
+WHERE customer_id = ANY (SELECT customer_id FROM Purchases);
+
 ![Screenshot_20241104-205133_Chrome](https://github.com/user-attachments/assets/3f72655b-9fe3-429b-9e19-4cfdd60148f8)
+
+SELECT customer_name 
+FROM Customer c 
+WHERE EXISTS (SELECT 1 FROM Purchases p WHERE c.customer_id = p.customer_id);
+![Screenshot_20241105-082713_Chrome](https://github.com/user-attachments/assets/6b58ceb8-232d-42c8-9665-9db284041805)
+
